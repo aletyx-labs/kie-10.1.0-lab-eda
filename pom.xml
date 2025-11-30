@@ -4,7 +4,7 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>ai.aletyx.kie.workshop</groupId>
-  <version>10.0.0</version>
+  <version>10.1.0</version>
   <artifactId>lab-eda</artifactId>
 
   <properties>
@@ -48,10 +48,12 @@
       <groupId>io.quarkus</groupId>
       <artifactId>quarkus-smallrye-health</artifactId>
     </dependency>
+
     <dependency>
       <groupId>org.drools</groupId>
       <artifactId>drools-quarkus-rules</artifactId>
     </dependency>
+
     <dependency>
       <groupId>org.drools</groupId>
       <artifactId>drools-addons-quarkus-events-rules</artifactId>
@@ -61,6 +63,7 @@
       <groupId>org.drools</groupId>
       <artifactId>drools-quarkus-decisions</artifactId>
     </dependency>
+
     <dependency>
       <groupId>org.kie</groupId>
       <artifactId>kie-addons-quarkus-events-decisions</artifactId>
@@ -77,6 +80,7 @@
       <groupId>io.quarkus</groupId>
       <artifactId>quarkus-resteasy-jackson</artifactId>
     </dependency>
+
     <dependency>
       <groupId>io.quarkus</groupId>
       <artifactId>quarkus-smallrye-reactive-messaging-kafka</artifactId>
@@ -85,6 +89,15 @@
       <groupId>org.kie</groupId>
       <artifactId>kie-addons-quarkus-messaging</artifactId>
     </dependency>
+    <dependency>
+      <groupId>org.jbpm</groupId>
+      <artifactId>jbpm-with-drools-quarkus</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>org.kie</groupId>
+      <artifactId>kie-addons-quarkus-events-process</artifactId>
+    </dependency>
+
     <dependency>
       <groupId>io.quarkus</groupId>
       <artifactId>quarkus-junit5</artifactId>
